@@ -9,3 +9,6 @@
    GITHUB - GIT Repository Hosting Service 라고 생각 하면 될 듯 합니다.
    당연한 이야기 이겠지만 GitHut를 잘 활용할려면 Git을 잘 쓸 수 있어야 합니다.
 
+2. Pull Request
+   개발자들 끼리 소통을 해서 원하는거 요청하는거 수정하는거를 자유롭게 서로 윈윈 할 수 있는 기능 [개발 소셜?]
+
